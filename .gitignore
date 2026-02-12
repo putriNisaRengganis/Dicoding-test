@@ -1,0 +1,9 @@
+node_modules/
+frontend/node_modules/
+backend/vendor/
+.next/
+frontend/.next/
+.env
+echo "node_modules/" >> .gitignore
+echo ".next/" >> .gitignore
+echo "vendor/" >> .gitignore
